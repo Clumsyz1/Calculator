@@ -55,5 +55,8 @@
 * `CustomStack.java`: คลาส Wrapper สำหรับ `java.util.Stack` เพื่อปรับแต่งการแสดงผล
 * `CustomQueue.java`: คลาส Wrapper สำหรับ `java.util.LinkedList` เพื่อจำลองพฤติกรรม Queue
 
-## 📝 ผู้พัฒนา
-* clumsyz1
+## ✍️ ผู้พัฒนา
+
+* [@Clumsyz1](https://github.com/Clumsyz1)
+
+หากพบปัญหาหรือข้อเสนอแนะ สามารถเปิด Issue หรือ Pull Request ได้เลย 🙌
